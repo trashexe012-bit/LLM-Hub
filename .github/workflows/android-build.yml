@@ -56,12 +56,13 @@ jobs:
         working-directory: android
         run: |
           chmod +x ./gradlew
+          printf 'sdk.dir=%s\nDEBUG_PREMIUM=true\n' "$ANDROID_HOME" > local.properties
           ./gradlew --no-daemon assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: LLM-Hub-1.7.0-debug-arm64-v8a
+          name: LLM-Hub-1.7.0-GitHub-Unlocked-arm64-v8a
           path: android/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 14
