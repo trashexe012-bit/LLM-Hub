@@ -25,11 +25,11 @@ android {
     ndkVersion = "29.0.13113456"
 
     defaultConfig {
-        applicationId = "app.llmhub"
+        applicationId = "com.llmhub.llmhub"
         minSdk = 27
         targetSdk = 37
         versionCode = 207
-        versionName = "1.7.0"
+        versionName = "1.7.0-github-unlocked"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         val debugPremium: Boolean = localProperties.getProperty("DEBUG_PREMIUM", "false").toBoolean()
